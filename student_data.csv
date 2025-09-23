@@ -1,0 +1,11 @@
+Name,Skills,Interests,AptitudeScore,ProblemSolvingScore,CGPA,RecommendedCourse
+Harsh,Python;Math,AI;ML,85,90,8.5,AI & ML
+Ravi,Cybersecurity;Linux,Networking;Security,78,80,7.9,Cybersecurity
+Simran,HTML;CSS;JavaScript,Web Development;Design,70,65,8.1,Full Stack Development
+Aditi,Solidity;Python,Blockchain;Finance,82,88,8.3,Blockchain
+Aman,Java;C++;DSA,Problem Solving;Development,76,85,7.8,Software Engineering
+Karan,SQL;Python,Data Analysis;Statistics,80,87,8.4,Data Science
+Meena,R;Statistics;ML,Data Science;AI,88,92,8.6,Data Science
+Pooja,Networking;Ethical Hacking,Security;Systems,75,78,7.7,Cybersecurity
+Arjun,JavaScript;React,Frontend;UI,68,72,7.9,Full Stack Development
+Divya,Python;Deep Learning,AI;Neural Networks,90,95,9.1,AI & ML
